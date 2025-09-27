@@ -1,0 +1,2 @@
+- Nickname : Bamboo
+- Favourite Food : ChaNom
